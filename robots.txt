@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://beau-finopsorg.github.io/sitemap.xml
